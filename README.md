@@ -31,6 +31,7 @@
 - [CC Switch：一键切换 Claude Code 供应商](https://ai-tools-lab-dx3.pages.dev/cc-switch-guide/)（[GitHub](https://github.com/farion1231/cc-switch)）
 - [Claude Code 额度不够怎么办](https://ai-tools-lab-dx3.pages.dev/claude-code-quota/) · [新手 10 条配置建议](https://ai-tools-lab-dx3.pages.dev/claude-code-tips/)
 - [国内如何合规订阅 Claude](https://ai-tools-lab-dx3.pages.dev/claude-china-compliance/)：中国大陆、香港不在 Anthropic 支持地区，本清单不提供任何绕过方法。
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## English
 - [Claude Code vs DeepSeek for developers in China](https://ai-tools-lab-dx3.pages.dev/en/claude-code-vs-deepseek/)
